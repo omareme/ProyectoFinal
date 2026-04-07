@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portafolio — OmarMontes</title>
+  <meta name="OmarMontes" content="Diseñador que materializa ideas en objetos físicos y productos gráficos. Diseño de producto experimental y artes gráficas." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===================================================
+       CURSOR PERSONALIZADO
+  ============================================================ -->
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <div class="cursor__dot"></div>
+    <div class="cursor__ring"></div>
+  </div>
+
+  <!-- ========================================================
+       NAVEGACIÓN LATERAL (oculta, aparece al hover izquierda)
+  ==================================== -->
+  <nav class="sidenav" id="sidenav" role="navigation" aria-label="Navegación principal">
+    <div class="sidenav__trigger" id="sidenav-trigger" aria-hidden="true"></div>
+    <div class="sidenav__panel">
+      <div class="sidenav__logo">
+        <span class="sidenav__logo-initials">OM</span>
+        <span class="sidenav__logo-title">Omar<br />Montes</span>
+      </div>
+      <ul class="sidenav__list">
+        <li><a class="sidenav__link" href="#inicio" data-label="01">Inicio</a></li>
+        <li><a class="sidenav__link" href="#proyectos" data-label="02">Proyectos</a></li>
+        <li><a class="sidenav__link" href="#proceso" data-label="03">Proceso</a></li>
+        <li><a class="sidenav__link" href="#servicios" data-label="04">Servicios</a></li>
+        <li><a class="sidenav__link" href="#contacto" data-label="05">Contacto</a></li>
+      </ul>
+      <div class="sidenav__footer">
+        <a href="mailto:omar@email.com" class="sidenav__email">omvr.montes@gmail.com</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       HEADER FLOTANTE
+  ============================================================ -->
+  <header class="header" id="header" role="banner">
+    <a class="header__brand" href="#inicio">OMR</a>
+    <button class="header__menu-btn" id="menu-btn" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+
+    <!-- ——— HERO ——— -->
+    <section class="hero" id="inicio" aria-label="Inicio">
+      <div class="hero__bg">
+        <div class="hero__grid-overlay" aria-hidden="true"></div>
+        <canvas class="hero__canvas" id="hero-canvas" aria-hidden="true"></canvas>
+      </div>
+      <div class="hero__content">
+        <p class="hero__eyebrow">Diseño Industrial × Artes Gráficas</p>
+        <h1 class="hero__title">
+          <span class="hero__title-line">Materializar</span>
+          <span class="hero__title-line hero__title-line--accent">ideas en</span>
+          <span class="hero__title-line">objetos.</span>
+        </h1>
+        <p class="hero__sub">
+          Del concepto al objeto físico.<br />
+          Del boceto al producto final.
+        </p>
+        <div class="hero__cta">
+          <a href="#proyectos" class="btn btn--primary">Ver proyectos</a>
+          <a href="#proceso" class="btn btn--ghost">Mi proceso</a>
+        </div>
+      </div>
+      <div class="hero__scroll-hint" aria-hidden="true">
+        <div class="hero__scroll-line"></div>
+        <span>scroll</span>
+      </div>
+      <div class="hero__counter" aria-hidden="true">
+        <span class="hero__counter-num">02</span>
+        <span class="hero__counter-label">proyectos activos</span>
+      </div>
+    </section>
+
+    <!-- ——— INTRO ——— -->
+    <section class="intro section" id="intro">
+      <div class="container">
+        <div class="intro__grid">
+          <div class="intro__text">
+            <span class="label reveal-up">Sobre el trabajo</span>
+            <h2 class="intro__heading reveal-up">
+              Proceso visible.<br />
+              <em>Resultado tangible.</em>
+            </h2>
+            <p class="intro__body reveal-up">
+              Trabajo desde una perspectiva de diseño interdisciplinario, explorando la relación entre lo material, lo visual y lo procesual.
+              Mis proyectos integran distintas áreas del diseño, donde la fabricación no es solo un medio,
+              sino parte esencial del lenguaje. Desde la experimentación con PVC en el desarrollo de una lámpara,
+              hasta la producción de stickers mediante serigrafía, cada pieza surge de entender qué se puede transformar,
+              imprimir, ensamblar y sostener, conectando concepto, técnica y experiencia.
+            </p>
+            <div class="intro__stats reveal-up">
+              <div class="stat">
+                <strong>PVC moldeado</strong>
+                <span>Diseño de producto</span>
+              </div>
+              <div class="stat">
+                <strong>Serigrafía</strong>
+                <span>Artes gráficas</span>
+              </div>
+              <div class="stat">
+                <strong>Proceso</strong>
+                <span>Como narrativa</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cards laterales con imágenes reales -->
+          <div class="intro__visual reveal-right">
+            <div class="intro__visual-box">
+              <div class="intro__visual-inner">
+                <span class="intro__visual-tag">Diseño de producto</span>
+                <img src="ImagenesProyecto\Lámpara1.jpeg" alt="Lámpara de PVC moldeado" class="intro__visual-img" />
+              </div>
+              <div class="intro__visual-inner intro__visual-inner--alt">
+                <span class="intro__visual-tag">Arte gráfico</span>
+                <img src="ImagenesProyecto/gatoTrajeColor.png" alt="Sticker serigrafiado" class="intro__visual-img" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ——— PROYECTOS ——— -->
+    <section class="projects section" id="proyectos">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="label">Proyectos</span>
+          <h2 class="section-title">Trabajo seleccionado</h2>
+        </div>
+        <div class="projects__grid">
+
+          <!-- Proyecto 1: Lámpara -->
+          <article class="project-card reveal-up" data-index="01">
+            <a href="#proyecto-lampara" class="project-card__link" aria-label="Ver proyecto: Lámpara PVC Moldeado">
+              <div class="project-card__media">
+                <img src="ImagenesProyecto\Lámpara.jpeg" alt="Lámpara PVC Moldeado" class="project-card__bg-img" />
+                <div class="project-card__overlay">
+                  <span class="project-card__cta">Ver proyecto →</span>
+                </div>
+              </div>
+              <div class="project-card__info">
+                <span class="project-card__num">01</span>
+                <div>
+                  <h3 class="project-card__title">Lámpara<br />PVC Moldeado</h3>
+                  <p class="project-card__desc">Diseño de producto experimental. Forma funcional emergente del proceso de moldeado térmico.</p>
+                  <div class="project-card__tags">
+                    <span class="tag">Industrial</span>
+                    <span class="tag">PVC</span>
+                    <span class="tag">Moldeado</span>
+                  </div>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <!-- Proyecto 2: Stickers -->
+          <article class="project-card project-card--alt reveal-up" data-index="02">
+            <a href="#proyecto-stickers" class="project-card__link" aria-label="Ver proyecto: Stickers Serigrafiados">
+              <div class="project-card__media">
+                <img src="ImagenesProyecto/FotoNoFumar.jpeg" alt="Sticker aplicado en calle" class="project-card__bg-img" />
+                <div class="project-card__overlay">
+                  <span class="project-card__cta">Ver proyecto →</span>
+                </div>
+              </div>
+              <div class="project-card__info">
+                <span class="project-card__num">02</span>
+                <div>
+                  <h3 class="project-card__title">Stickers<br />Serigrafiados</h3>
+                  <p class="project-card__desc">Serie gráfica impresa en serigrafía. Cada capa de tinta es parte del discurso visual.</p>
+                  <div class="project-card__tags">
+                    <span class="tag">Gráfica</span>
+                    <span class="tag">Serigrafía</span>
+                    <span class="tag">Serie</span>
+                  </div>
+                </div>
+              </div>
+            </a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ——— PROYECTO DETALLE: LÁMPARA ——— -->
+    <section class="project-detail section" id="proyecto-lampara">
+      <div class="project-detail__header">
+        <div class="container">
+          <span class="label reveal-up">Proyecto 01</span>
+          <h2 class="project-detail__title reveal-up">Lámpara<br /><em>PVC Moldeado</em></h2>
+          <p class="project-detail__lead reveal-up">
+            Exploración del PVC como material escultórico. La forma emerge del proceso de moldeado térmico,
+            donde el material dicta las posibilidades formales.
+          </p>
+        </div>
+      </div>
+
+      <div class="container">
+
+        <!-- Concepto -->
+        <div class="project-block reveal-up">
+          <div class="project-block__label">
+            <span class="step-num">A</span>
+            <span>Concepto</span>
+          </div>
+          <div class="project-block__content">
+            <h3>¿Qué pasa cuando el proceso es el diseño?</h3>
+            <p>La lámpara nació de una pregunta: ¿cómo hacer que el material hable por sí mismo? El PVC, al calentarse y moldearse, genera superficies orgánicas imposibles de replicar manualmente. Cada pieza es única por naturaleza.</p>
+          </div>
+          <div class="project-block__visual">
+            <div class="sketch-card">
+              <img src="ImagenesProyecto/BocetoInicial.png" alt="Boceto inicial de la lámpara" class="sketch-card__img" />
+              <span class="sketch-label">Boceto inicial</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Proceso: 4 pasos con imágenes reales -->
+        <div class="process-steps reveal-up">
+          <div class="process-step">
+            <div class="process-step__num">01</div>
+            <div class="process-step__icon">
+              <img src="ImagenesProyecto/MaterialCrudo.jpg" alt="Tubería PVC cruda" class="process-step__img" />
+            </div>
+            <h4>Material crudo</h4>
+            <p>PVC tubular de 110mm de diámetro</p>
+          </div>
+          <div class="process-step__arrow" aria-hidden="true">→</div>
+          <div class="process-step">
+            <div class="process-step__num">02</div>
+            <div class="process-step__icon">
+              <img src="ImagenesProyecto\CaloryPresión.png" alt="Calor y presión en el PVC" class="process-step__img" />
+            </div>
+            <h4>Calor + presión</h4>
+            <p>Moldeado térmico a 180°C</p>
+          </div>
+          <div class="process-step__arrow" aria-hidden="true">→</div>
+          <div class="process-step">
+            <div class="process-step__num">03</div>
+            <div class="process-step__icon">
+              <img src="ImagenesProyecto/FormaEmergente.png" alt="Forma emergente del moldeado" class="process-step__img" />
+            </div>
+            <h4>Forma emergente</h4>
+            <p>Geometría definida por el material</p>
+          </div>
+          <div class="process-step__arrow" aria-hidden="true">→</div>
+          <div class="process-step">
+            <div class="process-step__num">04</div>
+            <div class="process-step__icon">
+              <img src="ImagenesProyecto/LamparaProducto.png" alt="Lámpara terminada" class="process-step__img" />
+            </div>
+            <h4>Producto final</h4>
+            <p>Luminaria funcional + objeto escultórico</p>
+          </div>
+        </div>
+
+        <!-- Materiales -->
+        <div class="materials-section reveal-up">
+          <span class="label">Materiales</span>
+          <div class="materials-grid">
+            <div class="material-card">
+              <div class="material-card__img-wrap">
+                <img src="ImagenesProyecto/MaterialCrudo.jpg" alt="PVC sanitario" class="material-card__img" />
+              </div>
+              <strong>PVC Sanitario</strong>
+              <span>110mm / blanco</span>
+            </div>
+            <div class="material-card">
+              <div class="material-card__img-wrap">
+                <img src="ImagenesProyecto/Foco.jpg" alt="Foco E27" class="material-card__img" />
+              </div>
+              <strong>Foco E27</strong>
+              <span>Cálido / 2700K</span>
+            </div>
+            <div class="material-card">
+              <div class="material-card__img-wrap">
+                <img src="ImagenesProyecto/CableTextil.jpg" alt="Cable textil negro" class="material-card__img" />
+              </div>
+              <strong>Cable textil</strong>
+              <span>Negro / 1.5m</span>
+            </div>
+            <div class="material-card">
+              <div class="material-card__img-wrap">
+                <img src="ImagenesProyecto/MDF.png" alt="Madera MDF base" class="material-card__img" />
+              </div>
+              <strong>Madera MDF</strong>
+              <span>Base / 12mm</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Galería resultado final -->
+        <div class="gallery reveal-up">
+          <span class="label">Resultado final</span>
+          <div class="gallery__grid gallery__grid--lamp">
+            <div class="gallery__item gallery__item--large">
+              <img src="ImagenesProyecto/LamparaProducto.png" alt="Lámpara PVC — vista principal" class="gallery__img" />
+            </div>
+            <div class="gallery__item">
+              <img src="ImagenesProyecto/LamparaProducto2.png" alt="Lámpara PVC — vista lateral" class="gallery__img" />
+            </div>
+            <div class="gallery__item">
+              <img src="ImagenesProyecto\Lámpara.jpeg" alt="Lámpara PVC — detalle" class="gallery__img" />
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ——— PROYECTO DETALLE: STICKERS ——— -->
+    <section class="project-detail project-detail--alt section" id="proyecto-stickers">
+      <div class="project-detail__header">
+        <div class="container">
+          <span class="label reveal-up">Proyecto 02</span>
+          <h2 class="project-detail__title reveal-up">Stickers<br /><em>Serigrafiados</em></h2>
+          <p class="project-detail__lead reveal-up">
+            Serie gráfica impresa manualmente en serigrafía. El proceso artesanal convierte
+            cada tiraje en un objeto con memoria táctil e identidad propia.
+          </p>
+        </div>
+      </div>
+
+      <div class="container">
+
+        <!-- Concepto gráfico -->
+        <div class="project-block reveal-up">
+          <div class="project-block__label">
+            <span class="step-num">A</span>
+            <span>Concepto Gráfico</span>
+          </div>
+          <div class="project-block__content">
+            <h3>Gráfica con cuerpo</h3>
+            <p>La serigrafía aporta algo que la impresión digital no puede: espesor. Cada capa de tinta tiene presencia física. El registro imperfecto entre capas se convierte en parte del lenguaje visual, no en un error a corregir.</p>
+          </div>
+          <!-- Acordeón de capas con fotos reales — hover para expandir -->
+          <div class="project-block__visual">
+            <div class="color-layers">
+              <div class="color-layer">
+                <img src="ImagenesProyecto/Serigrafiacolores.jpeg" alt="Separación de colores" class="color-layer__img" />
+                <span class="color-layer__label">Colores</span>
+              </div>
+              <div class="color-layer">
+                <img src="ImagenesProyecto/emulsionserigrafi.jpg" alt="Emulsión fotosensible" class="color-layer__img" />
+                <span class="color-layer__label">Emulsión</span>
+              </div>
+              <div class="color-layer">
+                <img src="ImagenesProyecto/stickers-foto2.jpg" alt="Stickers impresos" class="color-layer__img" />
+                <span class="color-layer__label">Serie</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Proceso: 4 pasos con imágenes -->
+        <div class="process-steps reveal-up">
+          <div class="process-step">
+            <div class="process-step__num">01</div>
+            <div class="process-step__icon">
+              <img src="ImagenesProyecto\DiseñoVectorial.jpg" alt="Diseño vectorial" class="process-step__img" />
+            </div>
+            <h4>Diseño vectorial</h4>
+            <p>Separación por canales de color</p>
+          </div>
+          <div class="process-step__arrow" aria-hidden="true">→</div>
+          <div class="process-step">
+            <div class="process-step__num">02</div>
+            <div class="process-step__icon">
+              <img src="ImagenesProyecto/QuemadoDeMalla.JPG" alt="Quemado de malla serigráfica" class="process-step__img" />
+            </div>
+            <h4>Quemado de malla</h4>
+            <p>Emulsión fotosensible UV</p>
+          </div>
+          <div class="process-step__arrow" aria-hidden="true">→</div>
+          <div class="process-step">
+            <div class="process-step__num">03</div>
+            <div class="process-step__icon">
+              <img src="ImagenesProyecto/PasadoDeTinta.JPG" alt="Pasada de tinta" class="process-step__img" />
+            </div>
+            <h4>Pasada de tinta</h4>
+            <p>Capa por capa, color por color</p>
+          </div>
+          <div class="process-step__arrow" aria-hidden="true">→</div>
+          <div class="process-step">
+            <div class="process-step__num">04</div>
+            <div class="process-step__icon">
+              <img src="ImagenesProyecto/TirajeFinal.png" alt="Tiraje final de stickers" class="process-step__img" />
+            </div>
+            <h4>Tiraje final</h4>
+            <p>Serie numerada y firmada</p>
+          </div>
+        </div>
+
+        <!-- Galería stickers -->
+        <div class="gallery reveal-up">
+          <span class="label">Serie completa</span>
+          <div class="gallery__grid gallery__grid--stickers">
+            <div class="gallery__item gallery__item--large">
+              <img src="ImagenesProyecto/Bocetos.png" alt="Bocetos del sticker sobre mesa de trabajo" class="gallery__img" />
+            </div>
+            <div class="gallery__item">
+              <img src="ImagenesProyecto\FotoNoFumar.jpeg" alt="Diseño vectorial final No Fumar" class="gallery__img gallery__img--contain" />
+            </div>
+            <div class="gallery__item">
+              <img src="ImagenesProyecto\StickerFoto.png" alt="Sticker aplicado en poste urbano" class="gallery__img" />
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ——— PROCESO (metodología) ——— -->
+    <section class="methodology section" id="proceso">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="label">Metodología</span>
+          <h2 class="section-title">Cómo trabajo</h2>
+        </div>
+        <div class="methodology__intro reveal-up">
+          <p>El proceso no es un camino recto. Es un ciclo de ida y vuelta entre el concepto y la materia,
+          entre el dibujo y el material, entre lo que se imagina y lo que el objeto permite.</p>
+        </div>
+        <div class="methodology__phases">
+
+          <div class="phase reveal-up" data-phase="01">
+            <div class="phase__num">01</div>
+            <div class="phase__content">
+              <h3>Investigación material</h3>
+              <p>Cada proyecto comienza con una pregunta sobre el material. ¿Qué puede hacer? ¿Qué no puede hacer? ¿Qué pasa en los límites?</p>
+              <ul class="phase__list">
+                <li>Exploración de propiedades físicas</li>
+                <li>Pruebas de resistencia y deformación</li>
+                <li>Referentes históricos y contemporáneos</li>
+              </ul>
+            </div>
+            <div class="phase__visual">
+              <img src="ImagenesProyecto/InvestigacionMaterial.jpg" alt="Investigación de material" class="phase__visual-img" />
+            </div>
+          </div>
+
+          <div class="phase reveal-up" data-phase="02">
+            <div class="phase__num">02</div>
+            <div class="phase__content">
+              <h3>Boceto + prototipo rápido</h3>
+              <p>El dibujo es una herramienta de pensamiento, no de presentación. Los prototipos rápidos revelan lo que los bocetos no pueden.</p>
+              <ul class="phase__list">
+                <li>Bocetos explorativos (no presentables)</li>
+                <li>Maquetas en materiales de bajo costo</li>
+                <li>Iteración acelerada</li>
+              </ul>
+            </div>
+            <div class="phase__visual">
+              <img src="ImagenesProyecto\DiseñoPrototipado.png" alt="Diseño y prototipado" class="phase__visual-img" />
+            </div>
+          </div>
+
+          <div class="phase reveal-up" data-phase="03">
+            <div class="phase__num">03</div>
+            <div class="phase__content">
+              <h3>Producción + ajuste</h3>
+              <p>La pieza final se construye con la información acumulada de las fases anteriores. Los errores de prototipo se convierten en decisiones de diseño.</p>
+              <ul class="phase__list">
+                <li>Producción en taller</li>
+                <li>Control de calidad iterativo</li>
+                <li>Documentación del proceso</li>
+              </ul>
+            </div>
+            <div class="phase__visual">
+              <img src="ImagenesProyecto/productionajuste.jpg" alt="Producción y ajuste en taller" class="phase__visual-img" />
+            </div>
+          </div>
+
+          <div class="phase reveal-up" data-phase="04">
+            <div class="phase__num">04</div>
+            <div class="phase__content">
+              <h3>Contexto + aplicación</h3>
+              <p>El objeto existe en un espacio. La documentación final muestra el producto en su entorno real, no en un fondo blanco de estudio.</p>
+              <ul class="phase__list">
+                <li>Fotografía contextual</li>
+                <li>Documentación del proceso</li>
+                <li>Archivo y memoria del proyecto</li>
+              </ul>
+            </div>
+            <div class="phase__visual">
+              <img src="ImagenesProyecto/contextoAplicacion.jpg" alt="Contexto de aplicación real" class="phase__visual-img" />
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ——— SERVICIOS ——— -->
+    <section class="services section" id="servicios">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="label">Servicios</span>
+          <h2 class="section-title">¿En qué puedo ayudarte?</h2>
+        </div>
+        <div class="services__grid">
+
+          <div class="service-card reveal-up">
+            <h3 class="service-card__title">Diseño de producto</h3>
+            <p class="service-card__desc">Desarrollo de objetos físicos desde el concepto hasta la producción. Especialidad en materiales plásticos y procesos de manufactura accesible.</p>
+            <ul class="service-card__list">
+              <li>Concepto y bocetaje</li>
+              <li>Prototipado físico</li>
+              <li>Desarrollo para producción</li>
+            </ul>
+          </div>
+
+          <div class="service-card service-card--accent reveal-up">
+            <h3 class="service-card__title">Producción gráfica</h3>
+            <p class="service-card__desc">Diseño e impresión serigrafiada de series limitadas. Stickers, posters, parches y objetos impresos con carácter artesanal.</p>
+            <ul class="service-card__list">
+              <li>Diseño gráfico editorial</li>
+              <li>Serigrafía manual</li>
+              <li>Series numeradas</li>
+            </ul>
+          </div>
+
+          <div class="service-card reveal-up">
+            <h3 class="service-card__title">Consultoría de proceso</h3>
+            <p class="service-card__desc">Asesoría para marcas o proyectos que quieren incorporar procesos artesanales de manufactura en su identidad.</p>
+            <ul class="service-card__list">
+              <li>Diagnóstico de proceso</li>
+              <li>Selección de materiales</li>
+              <li>Documentación creativa</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ——— SOBRE MÍ ——— -->
+    <section class="about section" id="sobre-mi">
+      <div class="container">
+        <div class="about__grid">
+          <div class="about__portrait reveal-up">
+            <div class="about__portrait-frame">
+              <div class="about__portrait-inner">
+                <img src="ImagenesProyecto/gatoTrajeColor.png" alt="Avatar creativo" class="about__portrait-img" />
+              </div>
+              <div class="about__portrait-accent"></div>
+            </div>
+          </div>
+          <div class="about__text reveal-up">
+            <span class="label">Sobre mí</span>
+            <h2>Diseñador en el umbral entre la industria y el taller.</h2>
+            <p>Estudio diseño sin etiquetas, entendiendo la disciplina como un campo versátil que me permite crear soluciones adaptadas a cada problema.</p>
+            <p>Trabajo desde Ciudad de México.</p>
+            <div class="about__skills">
+              <div class="skill-bar">
+                <span>Pensamiento interdisciplinario aplicado</span>
+                <div class="skill-bar__track"><div class="skill-bar__fill" data-width="90"></div></div>
+              </div>
+              <div class="skill-bar">
+                <span>Desarrollo de producto y prototipado</span>
+                <div class="skill-bar__track"><div class="skill-bar__fill" data-width="85"></div></div>
+              </div>
+              <div class="skill-bar">
+                <span>Producción gráfica y materialidad</span>
+                <div class="skill-bar__track"><div class="skill-bar__fill" data-width="80"></div></div>
+              </div>
+              <div class="skill-bar">
+                <span>Diseño digital / UX-UI (en desarrollo)</span>
+                <div class="skill-bar__track"><div class="skill-bar__fill" data-width="75"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ——— CONTACTO ——— -->
+    <section class="contact section" id="contacto">
+      <div class="container">
+        <div class="contact__grid">
+          <div class="contact__info reveal-up">
+            <span class="label">Contacto</span>
+            <h2 class="contact__title">
+              Hablemos de<br />
+              <em>tu proyecto.</em>
+            </h2>
+            <p>¿Tienes un objeto en mente? ¿No sabes qué es todavía pero sabes que quieres hacerlo físico?</p>
+            <div class="contact__links">
+              <a href="mailto:omvr.montes@gmail.com" class="contact__email">omar.montes@gmail.com</a>
+              <div class="contact__social">
+                <a href="#" class="contact__social-link">Instagram</a>
+                <a href="#" class="contact__social-link">LinkedIn</a>
+              </div>
+            </div>
+          </div>
+          <div class="contact__form-wrap reveal-up">
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Nombre</label>
+                  <input type="text" id="name" name="name" placeholder="Tu nombre" autocomplete="name" />
+                </div>
+                <div class="form-group">
+                  <label for="email">Email</label>
+                  <input type="email" id="email" name="email" placeholder="tu@gmail.com" autocomplete="email" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="project-type">Tipo de proyecto</label>
+                <select id="project-type" name="project-type">
+                  <option value="">Selecciona una opción</option>
+                  <option value="product">Diseño de producto</option>
+                  <option value="graphic">Producción gráfica</option>
+                  <option value="consult">Consultoría</option>
+                  <option value="other">Otro</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message">Cuéntame</label>
+                <textarea id="message" name="message" rows="5" placeholder="¿En qué consiste tu proyecto?"></textarea>
+              </div>
+              <button type="submit" class="btn btn--primary btn--full">Enviar mensaje</button>
+              <div class="form-success" id="form-success" role="alert" aria-live="polite">
+                ✓ Mensaje recibido. Te respondo en menos de 48 horas.
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =================================================
+       FOOTER
+  =============================================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <p class="footer__brand">Omar Montes</p>
+          <p class="footer__tagline">Materializar ideas en objetos físicos.</p>
+        </div>
+        <nav aria-label="Navegación del pie de página">
+          <ul class="footer__nav">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#proceso">Proceso</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+        <div>
+          <p class="footer__copy">© 2025 Omar Montes</p>
+          <p class="footer__copy">Ciudad de México, MX</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
